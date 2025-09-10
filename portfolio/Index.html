@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rudra's Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #0d0d1a;
+      color: white;
+    }
+
+    /* Navbar */
+    header {
+      background: #1c1c1c;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header h2 {
+      font-size: 20px;
+    }
+
+    .menu-toggle {
+      font-size: 26px;
+      cursor: pointer;
+      display: block;
+    }
+
+    nav {
+      display: none;
+      flex-direction: column;
+      position: absolute;
+      top: 60px;
+      right: 20px;
+      background: #1c1c1c;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    nav a {
+      padding: 12px 20px;
+      color: white;
+      text-decoration: none;
+      display: block;
+    }
+
+    nav a:hover {
+      background: #333;
+    }
+
+    @media (min-width: 768px) {
+      nav {
+        display: flex !important;
+        position: static;
+        flex-direction: row;
+        background: none;
+      }
+      nav a {
+        margin-left: 20px;
+      }
+      .menu-toggle {
+        display: none;
+      }
+    }
+
+    /* Hero Section */
+    .hero {
+      display: flex;
+      flex-direction: column-reverse;
+      align-items: center;
+      justify-content: center;
+      padding: 60px 20px;
+      gap: 20px;
+    }
+
+    .hero-text {
+      max-width: 600px;
+      text-align: center;
+    }
+
+    .hero-text h1 {
+      font-size: 3.8rem;
+      margin-bottom: 10px;
+    }
+
+    .hero-text span {
+      color: #ff4db2;
+      font-weight: bold;
+    }
+
+    .hero img {
+      width: 25rem;
+      height: 25rem;
+      border-radius: 50%;
+      border: 4px solid #00cfff;
+      object-fit: cover;
+    }
+
+    @media (min-width: 768px) {
+      .hero {
+        flex-direction: row;
+        justify-content: space-around;
+        text-align: left;
+      }
+      .hero-text {
+        text-align: left;
+      }
+    }
+
+    /* Sections */
+    section {
+      padding: 50px 20px;
+    }
+
+    h2 {
+      color: #ff4db2;
+      font-size: 28px;
+      margin-bottom: 20px;
+      text-align: left;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    /* Skills */
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      margin-top: 20px;
+      gap: 20px;
+    }
+
+    .skills div {
+      text-align: center;
+    }
+
+    .skills img {
+      width: 60px;
+      margin-bottom: 10px;
+    }
+
+    /* Projects */
+    ul {
+      list-style: none;
+      font-size: 18px;
+    }
+
+    ul li {
+      margin: 8px 0;
+    }
+
+    /* Contact */
+    .contact p, .contact a {
+      font-size: 18px;
+      margin: 8px 0;
+      text-decoration: none;
+      color: white;
+    }
+
+    .contact a {
+      color: #00cfff;
+    }
+   footer {
+      background: #111;
+      padding: 20px 10px;
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    .footer-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .footer-container p {
+      font-size: 14px;
+      color: #bbb;
+    }
+
+    .socials {
+      display: flex;
+      gap: 15px;
+    }
+
+    .socials a {
+      font-size: 22px;
+      text-decoration: none;
+      color: #00cfff;
+      transition: 0.3s;
+    }
+
+    .socials a:hover {
+      color: #ff4db2;
+      transform: scale(1.2);
+    }
+
+    @media (min-width: 600px) {
+      .footer-container {
+        flex-direction: row;
+        justify-content: space-between;
+        width: 80%;
+        margin: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <h3>Rudra's-Portfolio</h3>
+    <span class="menu-toggle">☰</span>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Hello, I am Rudra Narayan <br> and I am a passionate <br><span>Web Developer</span></h1>
+    </div>
+    <img src="picrudra.jpg" alt="Rudra's Photo" class="hero-image">
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      My name is Rudra Narayan Sahu and I am currently pursuing B.Tech in Computer Science and Engineering with a specialization in Artificial Intelligence and Machine Learning in GIET University Gunupur.
+      I have done many projects in web development and AIML. I am a quick learner and I love to learn new technologies.
+      I am a good team player and I love to work in a team. I am a good communicator and I can communicate my ideas clearly.
+      I am a good problem solver and I can solve problems quickly. I am a good leader and I can lead a team.
+      I am a good listener and I can listen to others’ ideas. I am a good friend and I can be a good friend to you.
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"><p>HTML</p></div>
+      <div><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"><p>CSS</p></div>
+      <div><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"><p>JavaScript</p></div>
+      <div><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"><p>React JS</p></div>
+      <div><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg"><p>Node JS</p></div>
+      <div><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"><p>Python</p></div>
+      <div><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg"><p>MongoDB</p></div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Project :</h2>
+    <ul>
+      <li>1. Calculator</li>
+      <li>2. To-do List</li>
+      <li>3. E-commerce</li>
+      <li>4. Text-Utils App</li>
+      <li>5. Email Generator</li>
+      <li>6. Weather App</li>
+      <li>7. Portfolio</li>
+      <li>8. Tic Tac Toe</li>
+      <li>9. News App</li>
+      <li>10. Stone Paper Scissors</li>
+      <li>11. Netflix Clone</li>
+    </ul>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <p>If you have any questions or would like to get in touch, feel free to reach out!</p>
+    <p>Email: <a href="mailto:rudrasahu9007@gmail.com">rudrasahu9007@gmail.com</a></p>
+    <p>LinkedIn: <a href="#">LinkedIn Profile</a></p>
+    <p>Phone: 9668332924</p>
+  </section>
+  <footer>
+    <div class="footer-container">
+      <p>© 2025 Rudra Narayan Sahu | All Rights Reserved</p>
+      <div class="socials">
+        <a href="mailto:rudrasahu9007@gmail.com">📧</a>
+        <a href="https://www.linkedin.com" target="_blank">🔗</a>
+        <a href="https://github.com" target="_blank">💻</a>
+      </div>
+    </div>
+  </footer>
+  <script>
+    const toggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('nav');
+    toggle.addEventListener('click', () => {
+      nav.style.display = nav.style.display === 'flex' ? 'none' : 'flex';
+    });
+  </script>
+</body>
+</html>
